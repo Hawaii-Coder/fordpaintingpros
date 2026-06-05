@@ -1,0 +1,93 @@
+{
+  "images": [
+    {
+      "filename": "logo.jpg",
+      "bytes": 35970
+    },
+    {
+      "filename": "hero-photo.jpg",
+      "bytes": 150756
+    },
+    {
+      "filename": "about-photo.jpg",
+      "bytes": 170989
+    },
+    {
+      "filename": "parallax-bg.jpg",
+      "bytes": 153797
+    },
+    {
+      "filename": "gallery-1.jpg",
+      "bytes": 150756
+    },
+    {
+      "filename": "gallery-2.jpg",
+      "bytes": 133995
+    },
+    {
+      "filename": "gallery-3.jpg",
+      "bytes": 97230
+    },
+    {
+      "filename": "gallery-4.jpg",
+      "bytes": 193077
+    },
+    {
+      "filename": "gallery-5.jpg",
+      "bytes": 123097
+    },
+    {
+      "filename": "gallery-6.jpg",
+      "bytes": 153797
+    },
+    {
+      "filename": "property-1.jpg",
+      "bytes": 159078
+    },
+    {
+      "filename": "property-2.jpg",
+      "bytes": 139122
+    },
+    {
+      "filename": "property-3.jpg",
+      "bytes": 157633
+    },
+    {
+      "filename": "property-4.jpg",
+      "bytes": 126993
+    }
+  ],
+  "galleryOrder": [
+    {
+      "index": 1,
+      "caption": "Two-story repaint — new natural linen & mediterranean blue",
+      "file": "gallery-1.jpg"
+    },
+    {
+      "index": 2,
+      "caption": "Branded Ford truck on a Mililani repaint",
+      "file": "gallery-2.jpg"
+    },
+    {
+      "index": 3,
+      "caption": "Crew prepping a high-rise wall",
+      "file": "gallery-3.jpg"
+    },
+    {
+      "index": 4,
+      "caption": "Concrete spall repair — deep prep work",
+      "file": "gallery-4.jpg"
+    },
+    {
+      "index": 5,
+      "caption": "Vaulted-ceiling living-room paint",
+      "file": "gallery-5.jpg"
+    },
+    {
+      "index": 6,
+      "caption": "Ford Painting van — licensed, insured, free estimates",
+      "file": "gallery-6.jpg"
+    }
+  ],
+  "propertyCaptions": []
+}

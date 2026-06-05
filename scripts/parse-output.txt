@@ -1,0 +1,116 @@
+﻿--- KEY SECTIONS ---
+div topbar
+div hero-act
+div hero-yelp
+div hero-photo
+div hero-badge
+div trust
+section about
+div about-grid
+div about-copy reveal
+div about-team
+div about-card reveal
+section sectors
+section services
+section parallax
+section properties
+section reviews
+section contact
+div contact-grid
+
+--- SERVICES (8) ---
+1. Interior &amp; Exterior Painting
+   Our specialty. Clean prep, sharp lines, the kind of finish that holds up to Hawaii&apos;s sun and rain.
+   items (4): Whole-home repaints; Color consultation; Cabinet refinishing; Trim, doors &amp; ceilings...
+2. Waterproofing
+   Sealing, caulking, and surface waterproofing ΓÇö the prevention work that saves on repairs later.
+   items (4): Vulnerable area sealing; Caulking &amp; weatherproofing; Surface waterproofing; Moisture barrier work...
+3. Concrete Spall Repair
+   Our specialty. Deep prep, clean restoration. Concrete that&apos;s ready for paint and built to last.
+   items (4): Concrete prep &amp; restoration; Crack sealing; Surface deterioration repair; Pre-paint stabilization...
+4. Power Washing
+   Clean prep is everything. We power wash before we paint ΓÇö and stand-alone for property refreshes.
+   items (4): Pre-paint preparation; Exterior cleaning; Concrete &amp; masonry; Driveway &amp; walkway cleaning...
+5. Wallpapering
+   Hanging, removal, and replacement. Smooth installation that lasts.
+   items (4): Installation; Removal; Replacement; Repair...
+6. Epoxy Coatings
+   Floor coatings and high-traffic surface protection ΓÇö built for commercial and high-rise spaces.
+   items (4): Garage floors; Commercial spaces; High-traffic areas; Custom finishes...
+7. Carpentry &amp; Water Rot
+   Carpentry repair, water rot restoration, and plaster fixes ΓÇö done before the paint goes on.
+   items (4): Water rot restoration; Carpentry repair; Plaster repairs; Pre-paint structural fixes...
+8. Specialty Coatings
+   Textured ceilings, paint removal, and specialty finishes for jobs that need more than a brush.
+   items (4): Textured ceilings; Paint removal; Specialty coatings; Wall covering installation...
+
+--- REVIEWS (0) ---
+
+--- SECTORS RAW ---
+<section class="sectors" id="sectors"><div class="wrap">
+ <div class="sec-item reveal"><div class="si-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 12 9-9 9 9"/><path d="M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10"/><path d="M9 21v-6h6v6"/></svg></div><div><h4>Residential</h4><p>Whole-home and unit painting island-wide</p></div></div><div class="sec-item reveal"><div class="si-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></div><div><h4>Commercial</h4><p>Offices, retail, multi-unit properties</p></div></div><div class="sec-item reveal"><div class="si-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div><div><h4>High Rise</h4><p>Specialized for tall-building exteriors &amp; interiors</p></div></div><div class="sec-item reveal"><div class="si-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div><div><h4>Town Home</h4><p>HOA-coordinated, design-committee-friendly</p></div></div><div class="sec-item reveal"><div class="si-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a2 2 0 0 1 2-2h7l-1 5h6l-2 6h-7v9"/></svg></div><div><h4>Military Housing</h4><p>Approved military &amp; government contractor</p></div></div>
+</div></section>
+
+--- ABOUT SECTION (first 3000) ---
+<section class="about" id="about"><div class="wrap">
+ <div class="sec-head reveal"><span class="eyebrow">Our Story</span><h2>Meet <span class="ac">Dean Ford</span> ΓÇö Wahiawa&apos;s painting specialist</h2></div>
+ <div class="about-grid">
+   <div class="about-copy reveal">
+     <p>Since 2003 we have been helping Hawaii protect their investments. Fast, friendly, and fully functional, our professional Painting, Waterproofing, Carpentry, and Concrete Spall Repair Services is well renowned throughout the Hawaiian Islands.</p>
+     <p>Our team is up for every job, managing projects with the skill and experience our clients have come to expect. We always stand behind our work, with customer satisfaction being our #1 priority.</p>
+     <p class="quote">"Call us for a fast friendly Estimate and let us help you protect your investment."</p>
+     <p style="color:var(--muted);font-family:'Oswald';font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.88rem">ΓÇö President, Dean Ford</p>
+     <div class="about-team">
+       <div class="p"><b>Dean Ford</b><small>Owner ┬╖ President</small></div>
+       <div class="p"><b>20 Crew</b><small>Full Team</small></div>
+       <div class="p"><b>Since 2003</b><small>20+ Years</small></div>
+     </div>
+   </div>
+   <div class="about-card reveal">
+     <img src="[IMG]" alt="Dean Ford, President of Ford Painting Professionals ΓÇö in his Wahiawa shop, under the company banner">
+     <span class="about-tag">Dean Ford ┬╖ President</span>
+   </div>
+ </div>
+</div></section>
+
+--- PARALLAX ---
+
+ <span class="eyebrow" style="color:var(--gold)">The Ford Standard</span>
+ <h2>Free <span class="red">estimates</span>. Quoted price = <span class="gold">charged price</span>.</h2>
+ <div class="who">ΓÇö Ford Painting Professionals ┬╖ Since 2003</div>
+
+
+--- CONTACT (first 2000) ---
+<section class="contact" id="contact"><div class="wrap">
+ <div class="sec-head reveal"><span class="eyebrow" style="color:var(--gold)">Get In Touch</span><h2>Let&apos;s talk about your <span style="color:var(--gold)">project.</span></h2><p>Tell Dean what you need ΓÇö paint job, waterproofing, spall repair, or all of the above. Free estimates. Honest quotes. No pressure.</p></div>
+ <div class="contact-grid">
+   <div class="reveal">
+     <div class="ci"><div class="cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><h4>Call or Text Dean</h4><p><a href="tel:+18082160272">(808) 216-0272</a></p></div></div>
+     <div class="ci"><div class="cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Office</h4><p>225 Kellog St<br>Wahiawa, HI 96786</p></div></div>
+     <div class="ci"><div class="cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><h4>Hours</h4><p>Monday ΓÇô Friday<br>6:00 AM ΓÇô 3:30 PM<br><span style="color:#8a99ab">Sat &amp; Sun: Closed</span></p></div></div>
+     <div class="ci"><div class="cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Service Area</h4><p>All of Oahu<br>
+
+--- TOPBAR ---
+<div class="wrap">
+ <div class="tl">
+   <span class="ti"><span class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z" fill="currentColor" stroke="none"/></svg></span> <b>4.5 on Yelp</b> <span style="color:#8a8a8a">┬╖ 38 reviews</span></span>
+   <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> 225 Kellog St, Wahiawa</span>
+   <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> MonΓÇôFri 6aΓÇô3:30p</span>
+ 
+
+--- FOOTER (first 1500) ---
+<div class="wrap">
+ <div class="foot-grid">
+   <div class="foot-brand">
+     <img src="[IMG]" alt="Ford Painting Professionals logo">
+     <p><b style="color:#cfcfcf">Ford Painting Professionals</b> ΓÇö Oahu&apos;s painting, waterproofing, and concrete spall repair specialists since 2003. Licensed CT-25781 ┬╖ Insured ┬╖ Free estimates.</p>
+   </div>
+   <div><h4>Services</h4><ul><li><a href="#services">Painting</a></li><li><a href="#services">Waterproofing</a></li><li><a href="#services">Concrete Spall Repair</a></li><li><a href="#services">Power Washing</a></li><li><a href="#services">Wallpapering</a></li><li><a href="#services">Epoxy Coatings</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="tel:+18082160272">(808) 216-0272</a></li><li>225 Kellog St, Wahiawa, HI</li><li>MonΓÇôFri 6aΓÇô3:30p</li><li>Free Estimates ┬╖ Licensed ┬╖ Insured</li></ul></div>
+ </div>
+ <div class="foot-bottom"><span>┬⌐ 2026 Ford Painting Professionals ┬╖ Wahiawa, HI ┬╖ Lic CT-25781</span><span>4.5Γÿà Yelp ┬╖ Since 2003</span></div>
+</div>
+
+--- GALLERY FIGURES (0) ---
+
+--- PROPERTIES (0) ---

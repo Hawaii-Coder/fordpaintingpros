@@ -1,0 +1,193 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Interior & Exterior Painting",
+      "description": "Our specialty. Clean prep, sharp lines, the kind of finish that holds up to Hawaii's sun and rain.",
+      "items": [
+        "Whole-home repaints",
+        "Color consultation",
+        "Cabinet refinishing",
+        "Trim, doors & ceilings"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m14.622 17.897-10.68-2.913\"/><path d=\"M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z\"/><path d=\"M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15\"/></svg>"
+    },
+    {
+      "id": 2,
+      "title": "Waterproofing",
+      "description": "Sealing, caulking, and surface waterproofing — the prevention work that saves on repairs later.",
+      "items": [
+        "Vulnerable area sealing",
+        "Caulking & weatherproofing",
+        "Surface waterproofing",
+        "Moisture barrier work"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z\"/></svg>"
+    },
+    {
+      "id": 3,
+      "title": "Concrete Spall Repair",
+      "description": "Our specialty. Deep prep, clean restoration. Concrete that's ready for paint and built to last.",
+      "items": [
+        "Concrete prep & restoration",
+        "Crack sealing",
+        "Surface deterioration repair",
+        "Pre-paint stabilization"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"1\"/><path d=\"M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6\"/></svg>"
+    },
+    {
+      "id": 4,
+      "title": "Power Washing",
+      "description": "Clean prep is everything. We power wash before we paint — and stand-alone for property refreshes.",
+      "items": [
+        "Pre-paint preparation",
+        "Exterior cleaning",
+        "Concrete & masonry",
+        "Driveway & walkway cleaning"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6v4H9z\"/><path d=\"M11 7v4h2V7\"/><path d=\"M3 18a5 5 0 0 1 10 0v3H3z\"/><path d=\"M15 12a2 2 0 0 1 4 0v3\"/><circle cx=\"6\" cy=\"14\" r=\"1\" fill=\"currentColor\"/><circle cx=\"9\" cy=\"16\" r=\"1\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": 5,
+      "title": "Wallpapering",
+      "description": "Hanging, removal, and replacement. Smooth installation that lasts.",
+      "items": [
+        "Installation",
+        "Removal",
+        "Replacement",
+        "Repair"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2 2 7l10 5 10-5-10-5Z\"/><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"/></svg>"
+    },
+    {
+      "id": 6,
+      "title": "Epoxy Coatings",
+      "description": "Floor coatings and high-traffic surface protection — built for commercial and high-rise spaces.",
+      "items": [
+        "Garage floors",
+        "Commercial spaces",
+        "High-traffic areas",
+        "Custom finishes"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"14\" height=\"6\" rx=\"1\"/><path d=\"M17 6h4M19 6v3M14 11v3a2 2 0 0 1-2 2H6a2 2 0 0 0-2 2v4\"/></svg>"
+    },
+    {
+      "id": 7,
+      "title": "Carpentry & Water Rot",
+      "description": "Carpentry repair, water rot restoration, and plaster fixes — done before the paint goes on.",
+      "items": [
+        "Water rot restoration",
+        "Carpentry repair",
+        "Plaster repairs",
+        "Pre-paint structural fixes"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m3 12 9-9 9 9\"/><path d=\"M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10\"/><path d=\"M9 21v-6h6v6\"/></svg>"
+    },
+    {
+      "id": 8,
+      "title": "Specialty Coatings",
+      "description": "Textured ceilings, paint removal, and specialty finishes for jobs that need more than a brush.",
+      "items": [
+        "Textured ceilings",
+        "Paint removal",
+        "Specialty coatings",
+        "Wall covering installation"
+      ],
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2 2 7l10 5 10-5-10-5Z\"/><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"/></svg>"
+    }
+  ],
+  "sectors": [
+    {
+      "title": "Residential",
+      "text": "Whole-home and unit painting island-wide",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m3 12 9-9 9 9\"/><path d=\"M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10\"/><path d=\"M9 21v-6h6v6\"/></svg>"
+    },
+    {
+      "title": "Commercial",
+      "text": "Offices, retail, multi-unit properties",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01\"/></svg>"
+    },
+    {
+      "title": "High Rise",
+      "text": "Specialized for tall-building exteriors & interiors",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"6\"/><path d=\"M15.477 12.89 17 22l-5-3-5 3 1.523-9.11\"/></svg>"
+    },
+    {
+      "title": "Town Home",
+      "text": "HOA-coordinated, design-committee-friendly",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2 2 7l10 5 10-5-10-5Z\"/><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"/></svg>"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/gallery-1.jpg",
+      "alt": "Two-story repaint — new natural linen & mediterranean blue",
+      "caption": "Two-story repaint — new natural linen & mediterranean blue",
+      "objectPosition": "center 50%"
+    },
+    {
+      "src": "/images/gallery-2.jpg",
+      "alt": "Branded Ford truck on a Mililani repaint",
+      "caption": "Branded Ford truck on a Mililani repaint",
+      "objectPosition": "center 50%"
+    },
+    {
+      "src": "/images/gallery-3.jpg",
+      "alt": "Crew prepping a high-rise wall",
+      "caption": "Crew prepping a high-rise wall",
+      "objectPosition": "center 50%"
+    },
+    {
+      "src": "/images/gallery-4.jpg",
+      "alt": "Concrete spall repair — deep prep work",
+      "caption": "Concrete spall repair — deep prep work",
+      "objectPosition": "center 50%"
+    },
+    {
+      "src": "/images/gallery-5.jpg",
+      "alt": "Vaulted-ceiling living-room paint",
+      "caption": "Vaulted-ceiling living-room paint",
+      "objectPosition": "center 35%"
+    },
+    {
+      "src": "/images/gallery-6.jpg",
+      "alt": "Ford Painting van — licensed, insured, free estimates",
+      "caption": "Ford Painting van — licensed, insured, free estimates",
+      "objectPosition": "center 50%"
+    }
+  ],
+  "properties": [],
+  "reviews": [
+    {
+      "quote": "\"When Dean inspected our home to develop his quote, he answered all my questions and provided solid advice. After we approved his quote, his team thoroughly prepped the house — power wash, covered fixtures and windows, covered our neighbor's car to prevent over-spray, and caulked vulnerable moisture areas. They identified wood rot at gutter corners, repaired it in a timely fashion, and even replaced corner sidings and sealed the gutter corners. Quality work, fair pricing, and they kept their word.\"",
+      "attr": "Verified Yelp Review"
+    },
+    {
+      "quote": "\"They were fast and excellent. One of the lowest quotes received. Very neat — moved furniture and stuff away from the walls then put it back. Would use Dean and his crew again.\"",
+      "attr": "Verified Yelp Review"
+    }
+  ],
+  "trust": [
+    {
+      "title": "Licensed",
+      "text": "CT-25781 · Painting & Waterproofing",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><path d=\"m9 12 2 2 4-4\"/></svg>"
+    },
+    {
+      "title": "Insured",
+      "text": "Fully bonded & covered",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"6\"/><path d=\"M15.477 12.89 17 22l-5-3-5 3 1.523-9.11\"/></svg>"
+    },
+    {
+      "title": "Since 2003",
+      "text": "20+ years on Oahu",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/></svg>"
+    },
+    {
+      "title": "4.5★ on Yelp",
+      "text": "38 reviews · \"fast & excellent\"",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m12 2 3 7 7 .8-5.3 4.7 1.6 7-6.3-3.7-6.3 3.7 1.6-7L3 9.8 10 9z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+    }
+  ]
+}
